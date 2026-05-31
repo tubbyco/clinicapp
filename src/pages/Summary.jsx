@@ -1,7 +1,7 @@
 import { useContext } from "react";
 import { ArrowLeft } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import { BookingContext } from "./BookingContext";
+import { BookingContext } from "../components/BookingContext";
 import clinicIcon from "../assets/clinic-icon.svg";
 import calendarIcon from "../assets/calendar-icon.svg";
 import clockIcon from "../assets/clock-icon.svg";

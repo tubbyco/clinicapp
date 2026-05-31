@@ -1,7 +1,7 @@
 import { useContext, useState } from "react";
 import { ArrowLeft, CircleAlert } from "lucide-react";
 import { useNavigate } from "react-router-dom";
-import { BookingContext } from "./BookingContext";
+import { BookingContext } from "../components/BookingContext";
 
 function Consultation() {
   const [selected, setSelected] = useState("");

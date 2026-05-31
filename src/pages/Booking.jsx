@@ -1,7 +1,7 @@
 import { useContext, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft, CircleAlert } from "lucide-react";
-import { BookingContext } from "./BookingContext";
+import { BookingContext } from "../components/BookingContext";
 
 function Booking() {
   const [fullname, setFullName] = useState("");

@@ -4,7 +4,7 @@ import Consultation from "./pages/Consultation.jsx";
 import DateTime from "./pages/DateTime.jsx";
 import Booking from "./pages/Booking.jsx";
 import Summary from "./pages/Summary.jsx";
-import { BookingProvider } from "./pages/BookingContext";
+import { BookingProvider } from "./components/BookingContext.jsx";
 
 function App() {
   return (
